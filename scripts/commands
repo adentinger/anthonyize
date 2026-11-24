@@ -33,9 +33,9 @@ configureGit() {
         echo 'AGENTS.local.md' >> "${EXCLUDES_FILE}" || return
         echo '.claude/settings.local.json' >> "${EXCLUDES_FILE}" || return
         echo '.claude.local/' >> "${EXCLUDES_FILE}" || return
-        echo '# Issue resolution checklists' >> "${EXCLUDES_FILE}" || return
-        echo 'TODO-*.md' >> "${EXCLUDES_FILE}" || return
+        echo '# Issue resolution checklists and agent plan/spec files' >> "${EXCLUDES_FILE}" || return
         echo 'TODO_*.md' >> "${EXCLUDES_FILE}" || return
+        echo 'SPEC_*.md' >> "${EXCLUDES_FILE}" || return
         echo '###########################################' >> "${EXCLUDES_FILE}" || return
         git confg core.excludesfile "${EXCLUDES_FILE}"
 
