@@ -37,6 +37,9 @@ configureGit() {
         echo 'TODO_*.md' >> "${EXCLUDES_FILE}" || return
         echo 'TEST_*.md' >> "${EXCLUDES_FILE}" || return
         echo 'SPEC_*.md' >> "${EXCLUDES_FILE}" || return
+        echo '# Formal spec (Q&A resulting from an agent running a formal ' >> "${EXCLUDES_FILE}" || return
+        echo '# solver and trying to find spec inconsistencies)' >> "${EXCLUDES_FILE}" || return
+        echo 'FSPEC_*.md' >> "${EXCLUDES_FILE}" || return
         echo 'PLAN_*.md' >> "${EXCLUDES_FILE}" || return
         echo '###########################################' >> "${EXCLUDES_FILE}" || return
         git confg core.excludesfile "${EXCLUDES_FILE}"
